@@ -2,9 +2,9 @@
 **Latest Version:** 1.5.0 (Minecraft 1.17)
 ## Gameplay
 ### Advancements
-- Added advancements from Bedorck and Legacy versions of Minecraft.<sup>[[1]](https://github.com/CraftyG/vanilla_parity/wiki/_new#footnotes)</sup>
+- Added advancements from Bedorck and Legacy versions of Minecraft.<sup>[[1]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
 ### Raids
-- Raids work in the nether.<sup>[[2]](https://github.com/CraftyG/vanilla_parity/wiki/_new#footnotes)</sup>
+- Raids work in the nether.<sup>[[2]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
 ## Blocks
 ### Beds
 - Can be redyed with crafting.
@@ -23,7 +23,7 @@
 ### Jukeboxes
 - Make note particles when playing music.
 ### Netherrack
-- Entering a nether portal will create a platform of netherrack if it's in an unsafe area.<sup>[[3]](https://github.com/CraftyG/vanilla_parity/wiki/_new#footnotes)</sup>
+- Entering a nether portal will create a platform of netherrack if it's in an unsafe area.<sup>[[3]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
 ### Respawn Anchors
 - Keep the amount of charges when mined with Silk Touch.
 ### Snow
