@@ -39,6 +39,8 @@
 - Can be obtained by fishing in jungle biomes as a junk item.
 ### Compass
 - Using it on a lodestone will add a custom model data to that compass.
+### Explorer Maps
+- Buried treasure explorer maps now match the colored markings to Bedrock Edition.
 ### Tridents
 - Tridents enchanted with Loyalty will return to the player if thrown into the void.
 ## Mobs
