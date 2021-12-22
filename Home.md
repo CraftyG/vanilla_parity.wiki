@@ -11,7 +11,9 @@
 ### Cakes
 - Make a burp sound when eaten.
 ### Campfires
-- Can be lit when a player steps onto them while burning
+- Can be lit when a player steps onto them while burning.
+### Cave Vines
+- Will always yield a glow berry if using a tool with Silk Touch, even if the vine appears empty.
 ### Cobwebs
 - Can be crafted into 9 srting.
 ### Dirt Paths
@@ -41,6 +43,8 @@
 - Using it on a lodestone will add a custom model data to that compass.
 ### Explorer Maps
 - Buried treasure explorer maps now match the colored markings to Bedrock Edition.
+### Ender Pealrs
+- Teleporting will make teleportation noises.
 ### Tridents
 - Tridents enchanted with Loyalty will return to the player if thrown into the void.
 ## Mobs
@@ -78,7 +82,6 @@
 ### Buried Treasure
 - Chest loot can offer the following alongside its regular loot table:
   - Chainmail armor
-  - Potion of water breathing
   - Potion of regeneration
   - Music discs (Mellohi and Wait)
   - Name tags
@@ -91,9 +94,7 @@
 ### General
 - Bamboo generates in variant jungle biomes.
 - Huge mushrooms generate in swamps.
-- Fallen trees generate in a few wooden biomes.
-### Structures
-- Villages and pillager outposts can generate in sunflower plains and snowy taiga biomes.
+- Some biomes have more diverse water colors.
 ***
 ## Footnotes
 1. Not all achievements are implemented. Some are too difficult to detect while other's aren't efficient to implement.
