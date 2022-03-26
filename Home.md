@@ -152,7 +152,7 @@
 **Zombie Villagers**
 - It now takes 2000 ticks (1 minute and 40 seconds) for a zombie villager to be cured, rather than between 3-5 minutes.
 
-## LootTables
+## Loot Tables
 **Buried Treasure**
 - Chest loot can offer the following alongside its regular loot table:
   -  Chainmail armor
