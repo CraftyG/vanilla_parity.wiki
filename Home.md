@@ -1,102 +1,214 @@
-# <div align="center">Full Vanilla Parity Changelog</div>
-**Latest Version:** 1.5.0 (Minecraft 1.17)
 ## Gameplay
-### Advancements
-- Added advancements from Bedorck and Legacy versions of Minecraft.<sup>[[1]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
-### Raids
-- Raids work in the nether.<sup>[[2]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
+**Advancements**
+- Added several advancements from both Legacy and Bedrock Versions.
+
+**Raids**
+- Raids work in the nether.
 ## Blocks
-### Beds
-- Can be redyed with crafting.
-### Cakes
+**Beds**
+- Can be re-dyed with crafting.
+
+**Cakes**
 - Make a burp sound when eaten.
-### Campfires
-- Can be lit when a player steps onto them while burning.
-### Cave Vines
-- Will always yield a glow berry if using a tool with Silk Touch, even if the vine appears empty.
-### Cobwebs
-- Can be crafted into 9 srting.
-### Dirt Paths
-- Can be mined with Silk Touch.
-### Ferns
-- Using bone meal on a grass/moss block can produce ferns.
-### Flowers
+
+**Campfires**
+- Can be lit when a player steps on them while burning.
+
+**Cave Vines**
+- Will always yield a glow berry if using a Silk Touch tool, even is the vine appears empty.
+
+**Cobwebs**
+- Can be crafted into 9 string.
+
+**Dirt Paths**
+- Drops itself when mined with Silk Touch.
+
+**Ferns**
+- Using bone meal on grass blocks will sometimes produce ferns.
+
+**Flowers**
 - Fortune works on tall flowers.
-### Jukeboxes
+
+**Jukeboxes**
 - Make note particles when playing music.
-### Netherrack
-- Entering a nether portal will create a platform of netherrack if it's in an unsafe area.<sup>[[3]](https://github.com/CraftyG/vanilla_parity/wiki#footnotes)</sup>
-### Respawn Anchors
-- Keep the amount of charges when mined with Silk Touch.
-### Snow
+
+**Netherrack**
+- Entering a nether portal will attempt to create a platform of netherrack under unsafe conditions.
+
+**Respawn Anchors**
+- Mining with Silk Touch will keep the amount of charges.
+
+**Snow**
 - While snowing snow can stack together forming random patches.
-### Wool
+
+**Wool**
 - Can be re-dyed with crafting.
 ## Items
-### Armor Stands
+**Armor Stands**
 - Have arms when placed.
-### Carrots on a Stick
+
+**Carrots on a Stick**
 - Recipe is shapeless.
-### Cocoa Beans
+
+**Cocoa Beans**
 - Can be obtained by fishing in jungle biomes as a junk item.
-### Compass
-- Using it on a lodestone will add a custom model data to that compass.
-### Explorer Maps
-- Buried treasure explorer maps now match the colored markings to Bedrock Edition.
-### Ender Pealrs
-- Teleporting will make teleportation noises.
-### Tridents
-- Tridents enchanted with Loyalty will return to the player if thrown into the void.
+
+**Explorer Maps**
+- Buried treasure maps now match the colored markings from Bedrock Edition.
+
+**Ender Pearls**
+- Teleporting with ender pearls make tleportation sounds.
+
+**Tridents**
+- Loyalty enchanted tridents will return to the player when thrown to the void.
+
+**Warped Fungi on a Stick**
+- Recipe is shapeless.
+
 ## Mobs
-### General
+**General**
 - Feeding mobs make corresponding particles.
+  - <details>
+      <summary>List of mobs (click to expand)</summary>
+
+    - Axolotls
+    - Bees
+    - Cats
+    - Chickens
+    - Cows
+    - Dolphins
+    - Donkeys
+    - Foxes
+    - Goats
+    - Hoglins
+    - Horses
+    - Llamas
+    - Mooshrooms
+    - Mules
+    - Ocelots
+    - Pandas
+    - Parrots
+    - Pigs
+    - Rabbits
+    - Sheep
+    - Striders
+    - Trader Llamas
+    - Turtles
+    - Wolves
+
+    </details>
 - Mobs spawned from raids have different loot drops. They can drop the following alongside their regular loot:
-  - Emeralds
-  - Enchanted Book
-  - 1 of any iron equipment (50% chance of being randomly enchanted)
-### Creepers
-- Charged creeper explosions will drop all heads/skull of mobs it has kills that have a head/skull rather than always dropping one.
-### Drowned
-- Drowned that spawn with a trident are more likely to drop them when killed.
-### Fish
+    - Emeralds
+    - Enchanted books
+    - 1 of any iron equipment (damaged, 50% of being randomly enchanted)
+
+**Creepers**
+- Charged creeper explosions will drop all heads/skulls of mobs it has killed rather than always dropping one.
+
+**Drowned**
+- Drowned that spawn with tridents are a bit more likely to drop them when killed.
+- Converted drowned have an 8% chance to spawn with a nautilus shell in their offhand.
+
+**Fish**
 - Can drop 1-2 bones when killed
-### Pillagers
+
+**Pandas**
+- Drop rates are affected by Looting, with 1 bamboo per level.
+
+**Pillagers**
 - Drop 0-2 arrows when killed.
-### Shulkers
-- Drop rates are affected by Looting, dropping up to 4 shulker shells with Looting III.
-### Villagers
-- Baby villagers will have a 10% chance to become a nitwit when grown into an adult.
-### Withers
-- Withers have different behavior:
-  - When at half health, it will creat an explosion and summon 4 wither skeletons.
-  - Will perform a charge attack when at low health.
-### Zombies
-- Baby zombies have a 15% chance to be able to become a jockey. They can ride:
-  - Wild wolves
-  - Ocelots and wild cats
-  - Most passive mobs (pigs, sheep, cows, mooshroom, foxes, pandas, llamas)
-  - Horses and variants
-  - Spiders and cave spiders
-  - Adult Zombies and variants
-## Loot Tables
-### Buried Treasure
+
+**Shulkers**
+- Drop count is affected by Looting, dropping up to four shulkers with Looting III.
+
+**Villagers**
+- Baby villagers have a 10% chance to become a nitwit when grown into an adult.
+
+**Withers**
+- Withers have different behavior
+  - When it reaches half health, it will create an explosion and summon four wither skeletons as reinforcements. This only happens once.
+  - Will perform a dash attack if it's at half health.
+
+**Zombies**
+- Baby zombies have a 15% chance to become a jockey that can ride more animals.
+  - <details>
+      <summary>click for more</summary>
+
+    - Wild wolves
+    - Ocelots and wild cats
+    - Pigs
+    - Sheep
+    - Cows
+    - Mooshroom
+    - Foxes
+    - Pandas
+    - Llamas
+    - Spiders and cave spiders
+    - Horses and variants
+    - Adult zombies and variants
+
+    </details>
+
+**Zombie Villagers**
+- It now takes 2000 ticks (1 minute and 40 seconds) for a zombie villager to be cured, rather than between 3-5 minutes.
+
+## LootTables
+**Buried Treasure**
 - Chest loot can offer the following alongside its regular loot table:
-  - Chainmail armor
-  - Potion of regeneration
-  - Music discs (Mellohi and Wait)
-  - Name tags
-  - Bottles o' enchanting
-  - Cake
-### Strongholds
-- Altar chests can offer 1-3 emeralds.
+  -  Chainmail armor
+  -  Potions of regeneration
+  -  Music discs ("mellohi" and "wait")
+  -  Name tags
+  -  Bottles o' Enchanting
+  -  Cake
+
+**Strongholds**
+- Altar chests can offer 1-3 Emeralds.
 - Storeroom chests can offer 1-3 ink sacs.
+
+**Bonus Chest**
+- Chest loot can offer the following alongside the regulat loot table:
+  - Brown mushrooms
+  - Cacti
+  - Carrots
+  - Potatoes
+  - Seeds
+  - Saplings
+
 ## World Generation
-### General
-- Bamboo generates in variant jungle biomes.
+**General**
 - Huge mushrooms generate in swamps.
 - Some biomes have more diverse water colors.
-***
-## Footnotes
-1. Not all achievements are implemented. Some are too difficult to detect while other's aren't efficient to implement.
-2. How raid spawning works in Java Edition is that it attempts to find a location, chosen at a certain distance away from the raid center. The target height is always on top of the topmost non-air block. For spawn location to be valid, the block underneath must have a solid opaque top face or be snow. In the Nether, the top-most area is the bedrock roof, but raiders won't be summoned because there is only one layer of opaque blocks.
-3. When a player goes through a nether portal, a marker will be summoned and check within a 3x4x7 area (underneath the center of where the player is standing and rotated accordingly from the direction of the nether portal itself) Each horizontal layer must consist of at least 10 of any block, but not more than 4 of either magma blocks or lava. These conditons are checked to determine if the nether portal the player is in a considered "safe" area. If the condition has been met for the top-most layer, the platform won't generate. If the conditions haven't been met for any of the layers, the platform will generate to where the portal has been located.
+  - <details>
+      <summary>List of Biomes (click to expand)</summary>
+
+      - Desert: `#32A598`
+      - Beaches and stony shores: `#1172b3`
+      - Badlands, savannas and variants: `#4E7F81`
+      - Mushroom Fields: `#8A8997`
+      - Taigas, snowy taigas, and old growth taigas: `#287082`
+      - Snowy plains, ice spikes, and snowy beach: `#14559B`
+      - Jungles and variants: `#14A2C5`
+      - The End and outer islands: `#62529E`
+
+    </details>
+- Villages and Pillager outposts can generate sunflower plains and snowy taigas.
+- Fallen trees generate in some wooded biomes.
+  - <details>
+      <summary>List of Biomes (click to expand)</summary>
+
+      - Forests and Flower Forests
+      - Jungles and variants
+      - Birch Forests and Old Growth Birch Forests
+      - Taigas and variants
+      - Windswept Forest
+
+    </details>
+
+**Sparse Jungles**
+- Bamboo can generate in sparse jungles.
+- Sparse Jungles use the same spawning chances as jungles.
+
+**Warm Oceans**
+- Large coral clusters will regularly generate within the biome.
+- Coral reefs will have coral blocks replaced with their dead variants or different stones.
