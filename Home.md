@@ -12,7 +12,7 @@
 - Make a burp sound when eaten.
 
 **Campfires**
-- Can be lit when a player steps on them while burning.
+- Can be lit when a mob steps on them while burning.
 
 **Cave Vines**
 - Will always yield a glow berry if using a Silk Touch tool, even is the vine appears empty.
@@ -79,6 +79,7 @@
     - Dolphins
     - Donkeys
     - Foxes
+    - Frogs
     - Goats
     - Hoglins
     - Horses
@@ -92,11 +93,13 @@
     - Rabbits
     - Sheep
     - Striders
+    - Tadpoles
     - Trader Llamas
     - Turtles
     - Wolves
 
     </details>
+- Some mobs can generate in more biomes.
 - Mobs spawned from raids have different loot drops. They can drop the following alongside their regular loot:
     - Emeralds
     - Enchanted books
@@ -151,6 +154,7 @@
 
 **Zombie Villagers**
 - It now takes 2000 ticks (1 minute and 40 seconds) for a zombie villager to be cured, rather than between 3-5 minutes.
+- Curing a nitwit zombie villager will make them unemployed once they're cured.
 
 ## Loot Tables
 **Buried Treasure**
@@ -205,9 +209,17 @@
 
     </details>
 
+**Igloos**
+- Villagers in igloos are of the snowy variant rather than the plains variant.
+- Zombie villagers are unemployed rather than always a cleric.
+
 **Sparse Jungles**
 - Bamboo can generate in sparse jungles.
 - Sparse Jungles use the same spawning chances as jungles.
+
+**Strongholds**
+- Generate randomly rather than in concentric rings.
+- There's a chance that it can generate underneath a village.
 
 **Warm Oceans**
 - Large coral clusters will regularly generate within the biome.
