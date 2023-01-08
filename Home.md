@@ -1,139 +1,30 @@
 ## Gameplay
-**Advancements**
-- Added several advancements from both Legacy and Bedrock Versions.
-
-**Raids**
-- Raids work in the nether.
+- Added several advancements from both Bedrock and Legacy versions.
+- Raids work in the Nether.
 ## Blocks
-**Beds**
-- Can be re-dyed with crafting.
-
-**Cakes**
-- Make a burp sound when eaten.
-
-**Campfires**
-- Can be lit when a mob steps on them while burning.
-
-**Cave Vines**
-- Will always yield a glow berry if using a Silk Touch tool, even is the vine appears empty.
-
-**Cobwebs**
-- Can be crafted into 9 string.
-
-**Dirt Paths**
-- Drops itself when mined with Silk Touch.
-
-**Ferns**
-- Using bone meal on grass blocks will sometimes produce ferns.
-
-**Flowers**
+- Beds can be re-dyed by crafting.
+- Bone mealing a grass block will sometimes produce ferns.
+- Campfires and candles can be ignited when a mob or player steps on them while burning.
+- Cave vines will always yield a glow berry if using a Silk Touch tool, even if it appears empty.
+- Cobwebs can be crafted into 9 string.
+- Dirt paths can be obtained by mining with Silk Touch.
+- Eating a cake slice makes a burp sound.
+- Entering a Nether Portal will attempt to create a netherrack platform under unsafe conditions.
 - Fortune works on tall flowers.
-
-**Jukeboxes**
-- Make note particles when playing music.
-
-**Netherrack**
-- Entering a nether portal will attempt to create a platform of netherrack under unsafe conditions.
-
-**Respawn Anchors**
-- Mining with Silk Touch will keep the amount of charges.
-
-**Snow**
-- While snowing snow can stack together forming random patches.
-
-**Wool**
-- Can be re-dyed with crafting.
+- Jukeboxes make note particles when playing music.
+- Mining a respawn anchor with Silk Touch will keep the amount of charges.
+- While snowing, snow can stack together forming random patches.
+  - Credits to [Francielly](https://github.com/Francy-chan) for allowing me to use [Snowy++](https://www.planetminecraft.com/data-pack/snowy-4725382/) for this data pack!
+- Wool can be re-dyed with crafting.
 ## Items
-**Armor Stands**
-- Have arms when placed.
-
-**Carrots on a Stick**
-- Recipe is shapeless.
-
-**Cocoa Beans**
-- Can be obtained by fishing in jungle biomes as a junk item.
-
-**Explorer Maps**
-- Buried treasure maps now match the colored markings from Bedrock Edition.
-
-**Ender Pearls**
-- Teleporting with ender pearls make tleportation sounds.
-
-**Tridents**
-- Loyalty enchanted tridents will return to the player when thrown to the void.
-
-**Warped Fungi on a Stick**
-- Recipe is shapeless.
-
+- Armor stands have arms when placed.
+- Buried treasure maps match the colored marking with Bedrock Edition.
+- Cocoa beans can be obtained by fishing in jungle biomes as a junk item.
+- Teleporting with ender pearls make teleportation sounds.
+- Tridents with Loyalty will return to the player when thrown into the void.
 ## Mobs
-**General**
-- Feeding mobs make corresponding particles.
-  - <details>
-      <summary>List of mobs (click to expand)</summary>
-
-    - Axolotls
-    - Bees
-    - Cats
-    - Chickens
-    - Cows
-    - Dolphins
-    - Donkeys
-    - Foxes
-    - Frogs
-    - Goats
-    - Hoglins
-    - Horses
-    - Llamas
-    - Mooshrooms
-    - Mules
-    - Ocelots
-    - Pandas
-    - Parrots
-    - Pigs
-    - Rabbits
-    - Sheep
-    - Striders
-    - Tadpoles
-    - Trader Llamas
-    - Turtles
-    - Wolves
-
-    </details>
-- Some mobs can generate in more biomes.
-- Mobs spawned from raids have different loot drops. They can drop the following alongside their regular loot:
-    - Emeralds
-    - Enchanted books
-    - 1 of any iron equipment (damaged, 50% of being randomly enchanted)
-
-**Creepers**
-- Charged creeper explosions will drop all heads/skulls of mobs it has killed rather than always dropping one.
-
-**Drowned**
-- Drowned that spawn with tridents are a bit more likely to drop them when killed.
-- Converted drowned have an 8% chance to spawn with a nautilus shell in their offhand.
-
-**Fish**
-- Can drop 1-2 bones when killed
-
-**Pandas**
-- Drop rates are affected by Looting, with 1 bamboo per level.
-
-**Pillagers**
-- Drop 0-2 arrows when killed.
-
-**Shulkers**
-- Drop count is affected by Looting, dropping up to four shulkers with Looting III.
-
-**Villagers**
 - Baby villagers have a 10% chance to become a nitwit when grown into an adult.
-
-**Withers**
-- Withers have different behavior
-  - When it reaches half health, it will create an explosion and summon four wither skeletons as reinforcements. This only happens once.
-  - Will perform a dash attack if it's at half health.
-
-**Zombies**
-- Baby zombies have a 15% chance to become a jockey that can ride more animals.
+- Baby zombies have a 15% chance to be able to ride some other mobs.
   - <details>
       <summary>click for more</summary>
 
@@ -151,36 +42,57 @@
     - Adult zombies and variants
 
     </details>
-
-**Zombie Villagers**
-- It now takes 2000 ticks (1 minute and 40 seconds) for a zombie villager to be cured, rather than between 3-5 minutes.
-- Curing a nitwit zombie villager will make them unemployed once they're cured.
-
+- Charged creeper explosions will drop all heads/skulls of mobs it has killed rather than always dropping one.
+- Curing zombie villagers now only takes 2000 ticks (1m 40s), rather than between 3-5 minutes.
+- Curing a nitwit villager will make them unemployed once they're cured.
+- Drowned that spawn with a trident are a bit more likely to drop them when killed.
+- Feeding mobs make corresponding particles.
+- Fish can drop 1-2 bones when killed.
+- Pandas' drop rates are affected by Looting, with 1 bamboo per level.
+- Pillagers drop 0-2 arrows when killed.
+- Pillagers and vindicators spawned from raids have different loot drops. They can drop the following alongside their regular loot:
+  - Emeralds
+  - Enchanted books
+  - 1 of any iron equipment (damaged, 50% chance of being enchanted)
+- Shulkers' drop count is affected by Looting, dropping up to 4 shells with Looting III.
+- Some mobs can spawn in more biomes.
+- Withers have different behavior.
+  - They have 600 health.
+  - When it reaches half health, it will create an explosion and spawn 4 wither skeletons as reinforcements. This only happens once.
+  - Will perform a dash attack if it's at half-health.
+- Zombie converted to drowned have an 8% chance to have a nautilus shell in their offhand.
 ## Loot Tables
-**Buried Treasure**
-- Chest loot can offer the following alongside its regular loot table:
-  -  Chainmail armor
-  -  Potions of regeneration
-  -  Music discs ("mellohi" and "wait")
-  -  Name tags
-  -  Bottles o' Enchanting
-  -  Cake
-
-**Strongholds**
-- Altar chests can offer 1-3 Emeralds.
-- Storeroom chests can offer 1-3 ink sacs.
-
-**Bonus Chest**
-- Chest loot can offer the following alongside the regulat loot table:
+- Buried treasure loot can offer the following alongside it's regular loot table:
+Chainmail Armor
+Potions of Regeneration
+Music discs (mellohi and wait)
+Name tags
+Bottles o' Enchanting
+Cake
+- Spawn bonus chest loot offers the following alongside the regular loot table:
   - Brown mushrooms
   - Cacti
   - Carrots
   - Potatoes
   - Seeds
   - Saplings
-
+- Stronghold chests contain a bit of extra loot.
+- Altar chests can offer 1-3 emeralds.
+Storeroom chests can offer 1-3 ink sacs.
 ## World Generation
-**General**
+- Bamboo generates in sparse jungles.
+- Coral reefs will have large coral clusters, as well as having coral blocks replaced with dead coral or stones.
+- Fallen trees generate in some wooded biomes.
+  - <details>
+      <summary>List of Biomes (click to expand)</summary>
+
+      - Forests and Flower Forests
+      - Jungles and variants
+      - Birch Forests and Old Growth Birch Forests
+      - Taigas and variants
+      - Windswept Forest
+
+    </details>
 - Huge mushrooms generate in swamps.
 - Some biomes have more diverse water colors.
   - <details>
@@ -196,31 +108,6 @@
       - The End and outer islands: `#62529E`
 
     </details>
-- Villages and Pillager outposts can generate sunflower plains and snowy taigas.
-- Fallen trees generate in some wooded biomes.
-  - <details>
-      <summary>List of Biomes (click to expand)</summary>
-
-      - Forests and Flower Forests
-      - Jungles and variants
-      - Birch Forests and Old Growth Birch Forests
-      - Taigas and variants
-      - Windswept Forest
-
-    </details>
-
-**Igloos**
-- Villagers in igloos are of the snowy variant rather than the plains variant.
-- Zombie villagers are unemployed rather than always a cleric.
-
-**Sparse Jungles**
-- Bamboo can generate in sparse jungles.
-- Sparse Jungles use the same spawning chances as jungles.
-
-**Strongholds**
-- Generate randomly rather than in concentric rings.
-- There's a chance that it can generate underneath a village.
-
-**Warm Oceans**
-- Large coral clusters will regularly generate within the biome.
-- Coral reefs will have coral blocks replaced with their dead variants or different stones.
+- Sparse jungles use the same spawning chances as jungles.
+- Strongholds generate randomly rather than in concentric rings. They are now likely to generate underneath a village.
+- Villages and pillager outposts can generate in sunflower plains and snowy taigas.
