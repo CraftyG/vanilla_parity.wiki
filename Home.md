@@ -14,7 +14,6 @@
 - Jukeboxes make note particles when playing music.
 - Mining a respawn anchor with Silk Touch will keep the amount of charges.
 - While snowing, snow can stack together forming random patches.
-  - Credits to [Francielly](https://github.com/Francy-chan) for allowing me to use [Snowy++](https://www.planetminecraft.com/data-pack/snowy-4725382/) for this data pack!
 - Wool can be re-dyed with crafting.
 ## Items
 - Armor stands have arms when placed.
